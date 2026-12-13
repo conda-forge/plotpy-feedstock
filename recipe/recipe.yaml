@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: plotpy
-  version: "2.12.1"
+  version: "2.13.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/plotpy-${{ version }}.tar.gz
-  sha256: facf044af87dcfce821cda5d63f2c5eb79cfc11c87ef32e55d3ee5e90080f006
+  sha256: b82fa64be05c4b6fae9d0fdcf2431634856c7efa716766c8e79fb438a65249ed
 
 build:
   number: 0
@@ -36,7 +36,7 @@ requirements:
     - pip
   run:
     - python
-    - guidata >=3.17.1
+    - guidata >=3.17.4
     - pythonqwt >=0.17.1
     - scipy >=1.7.3
     - scikit-image >=0.19

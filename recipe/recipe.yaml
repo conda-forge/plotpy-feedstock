@@ -36,7 +36,7 @@ requirements:
     - pip
   run:
     - python
-    - guidata >=3.17.1
+    - guidata >=3.17.4
     - pythonqwt >=0.17.1
     - scipy >=1.7.3
     - scikit-image >=0.19
